@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plants vs Zombies | Fire Girl Resume Defense</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <div class="logo">🌸 <span>GARDEN DEFENSE</span></div>
+    <div class="top-note">FIRE GIRL'S RESUME QUEST <b>DAY 01</b></div>
+  </header>
+
+  <section class="game-shell">
+    <div class="toolbar">
+      <div class="sun-meter">☀ <strong id="sunCount">150</strong></div>
+      <button class="seed selected" data-plant="sunflower"><span>🌻</span><b>Sunflower</b><small>50 sun</small></button>
+      <button class="seed" data-plant="shooter"><span>🌱</span><b>Pea Plant</b><small>100 sun</small></button>
+      <button class="seed" data-plant="blocker"><span>🥬</span><b>Leaf Guard</b><small>75 sun</small></button>
+      <div class="wave-label">WAVE <b id="wave">1 / 7</b></div>
+    </div>
+
+    <div class="board-wrap">
+      <canvas id="game" width="1000" height="570" aria-label="Garden defense game"></canvas>
+      <div class="overlay" id="start">
+        <div class="modal">
+          <div class="front-note">NOTE: Make sure to clear every wave to explore and unlock all resume sections. Do not skip any wave!</div>\n          <div class="eyebrow">A RESUME DEFENSE ADVENTURE</div>
+          <h1>PLANTS VS.<br><em>ZOMBIES!</em></h1>
+          <p>Protect the pink garden from silly garden zombies! Grow plants, collect sunshine, and complete each wave to unlock a part of the resume.</p>
+          <div class="howto"><span>🌻 Sunflower = make sun</span><span>🌱 Pea Plant = defend a lane</span><span>🥬 Leaf Guard = block zombies</span><span>Tap a seed, then tap a garden tile.</span></div>
+          <button id="startBtn" class="pinkbtn">START DEFENDING ➜</button>
+        </div>
+      </div>
+      <div class="overlay hidden" id="resumeModal">
+        <article class="modal resume-modal">
+          <div class="eyebrow" id="resumeTag">RESUME UNLOCKED</div>
+          <h2 id="resumeTitle">PROFILE</h2>
+          <div id="resumeBody" class="resume-body"></div>
+          <button id="resumeNext" class="pinkbtn">NEXT WAVE ➜</button>
+        </article>
+      </div>
+      <div class="overlay hidden" id="end">
+        <div class="modal final">
+          <div class="eyebrow">ALL WAVES CLEARED</div>
+          <h1>GARDEN<br><em>HERO!</em></h1>
+          <p>You protected the garden and unlocked the full resume. Great work!</p>
+          <button id="again" class="pinkbtn">PLAY AGAIN ↻</button>
+        </div>
+      </div>
+      <div class="toast" id="toast">Choose a plant and tap an empty tile.</div>
+    </div>
+    <div class="bottom">
+      <span>Tap falling ☀ sunshine to collect it.</span>
+      <span>Defend all 5 lanes!</span>
+    </div>
+  </section>
+  <footer><span>🌸 PINK GARDEN • RESUME QUEST</span><span>TOUCH + MOUSE CONTROLS</span></footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
